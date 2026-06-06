@@ -1,11 +1,10 @@
 from fastapi import APIRouter, HTTPException
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
-from langchain_postgres.vectorstores import PGVector
-from langchain_google_genai import ChatGoogleGenerativeAI, GoogleGenerativeAIEmbeddings
+from langchain_google_genai import ChatGoogleGenerativeAI
+from app.vectorstore import get_retriever
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_core.output_parsers import StrOutputParser
-from langchain_core.runnables import RunnablePassthrough
 from langchain_core.messages import HumanMessage, AIMessage
 from operator import itemgetter
 import os
@@ -15,7 +14,9 @@ router = APIRouter(prefix="/chat", tags=["chat"])
 
 SYSTEM_PROMPT = """You are a helpful and accurate assistant analyzing a document.
 Use ONLY the retrieved context below to answer the question.
-If the answer is not in the context, say "I cannot find the answer in the provided document."
+Each context block is labeled with its source (page number).
+When answering, cite the source naturally — for example: "Pada halaman 3, disebutkan bahwa..." or "(Halaman 2)".
+If the answer is not in the context, say "Saya tidak menemukan jawaban tersebut dalam dokumen."
 Do not hallucinate or make up information.
 
 Context:
@@ -45,7 +46,6 @@ def _extract_text(content) -> str:
 
 
 def _to_lc_history(messages: list[UIMessage]) -> list:
-    """Convert all messages except last to LangChain history objects."""
     result = []
     for msg in messages[:-1]:
         text = _extract_text(msg.content)
@@ -59,16 +59,21 @@ def _to_lc_history(messages: list[UIMessage]) -> list:
 
 
 def _format_docs(docs) -> str:
-    return "\n\n".join(doc.page_content for doc in docs)
+    parts = []
+    for doc in docs:
+        meta = doc.metadata or {}
+        page = meta.get("page", meta.get("page_number", "?"))
+        chunk = meta.get("chunk_index", "?")
+        header = f"[Halaman {page}, Chunk {chunk}]"
+        parts.append(f"{header}\n{doc.page_content}")
+    return "\n\n".join(parts)
 
 
 @router.post("")
 async def chat(req: ChatRequest):
     """
-    Full RAG chat via LangChain LCEL pipeline. Returns plain text stream.
-
-    Pipeline (LCEL):
-      retriever → format_docs → prompt → ChatGoogleGenerativeAI → StrOutputParser
+    RAG chat via LangChain LCEL. Retrieval via SupabaseVectorStore (reads from
+    langchain_pg_embedding via match_document_chunks RPC). Plain text stream.
     """
     if not req.messages:
         raise HTTPException(400, "messages must not be empty")
@@ -79,18 +84,8 @@ async def chat(req: ChatRequest):
 
     chat_history = _to_lc_history(req.messages)
 
-    # ── LangChain: PGVector retriever ─────────────────────────
-    vectorstore = PGVector(
-        embeddings=GoogleGenerativeAIEmbeddings(
-            model="models/gemini-embedding-001",
-            google_api_key=os.environ["GOOGLE_API_KEY"],
-            output_dimensionality=1536,
-        ),
-        collection_name=req.document_id,
-        connection=os.environ["SUPABASE_DB_URL"],
-        use_jsonb=True,
-    )
-    retriever = vectorstore.as_retriever(search_kwargs={"k": 5})
+    # ── LangChain: DocumentRetriever (Supabase RPC) ───────────
+    retriever = get_retriever(req.document_id, k=5)
 
     # ── LangChain: LLM ────────────────────────────────────────
     llm = ChatGoogleGenerativeAI(
@@ -100,7 +95,6 @@ async def chat(req: ChatRequest):
     )
 
     # ── LangChain: LCEL RAG chain ─────────────────────────────
-    # itemgetter extracts keys from input dict, pipes into retriever + format
     prompt = ChatPromptTemplate.from_messages([
         ("system", SYSTEM_PROMPT),
         MessagesPlaceholder("chat_history"),
@@ -118,7 +112,6 @@ async def chat(req: ChatRequest):
         | StrOutputParser()
     )
 
-    # ── Stream plain text tokens ───────────────────────────────
     async def generate():
         try:
             async for token in rag_chain.astream({

@@ -162,6 +162,7 @@ async def process_document(req: ProcessRequest) -> ProcessResponse:
             connection=_get_db_url(),
             pre_delete_collection=True,
             use_jsonb=True,
+            create_extension=False,  # vector extension already enabled in Supabase
         )
     except Exception as e:
         print("[process] PGVector storage error:")
