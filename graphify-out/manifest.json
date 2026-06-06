@@ -1,0 +1,327 @@
+{
+  "D:\\Fariz\\Upwork\\DocuChat\\.claude\\settings.local.json": {
+    "mtime": 1777709017.8007097,
+    "ast_hash": "06bbcb8effaccf3a34c74c8571dcce48",
+    "semantic_hash": "06bbcb8effaccf3a34c74c8571dcce48"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\components.json": {
+    "mtime": 1777708350.4550278,
+    "ast_hash": "fc5c9e9a7b93eeb2f7b4e1ce0959e4a6",
+    "semantic_hash": "fc5c9e9a7b93eeb2f7b4e1ce0959e4a6"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\eslint.config.mjs": {
+    "mtime": 1777708165.5315702,
+    "ast_hash": "f1e80e839db34357a0e228efe227e759",
+    "semantic_hash": "f1e80e839db34357a0e228efe227e759"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\next-env.d.ts": {
+    "mtime": 1777708165.5740352,
+    "ast_hash": "ba64ff7d54714a8f64db89b1003207d8",
+    "semantic_hash": "ba64ff7d54714a8f64db89b1003207d8"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\next.config.ts": {
+    "mtime": 1778923707.6910348,
+    "ast_hash": "9bab3fabc1de3f0a480261c258edb404",
+    "semantic_hash": "9bab3fabc1de3f0a480261c258edb404"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\package.json": {
+    "mtime": 1779866449.5875976,
+    "ast_hash": "34a88830ae96e120465cf9801b39df8c",
+    "semantic_hash": "34a88830ae96e120465cf9801b39df8c"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\postcss.config.mjs": {
+    "mtime": 1777708165.5385902,
+    "ast_hash": "675899342e765a4d16acd75a53389101",
+    "semantic_hash": "675899342e765a4d16acd75a53389101"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\app\\(auth)\\layout.tsx": {
+    "mtime": 1778916912.2411833,
+    "ast_hash": "3e42d799b1a73f853acf8affd2aecfd2",
+    "semantic_hash": "3e42d799b1a73f853acf8affd2aecfd2"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\app\\(auth)\\login\\page.tsx": {
+    "mtime": 1777990957.0843318,
+    "ast_hash": "d8417915396cd621781a6be3b9340383",
+    "semantic_hash": "d8417915396cd621781a6be3b9340383"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\app\\(auth)\\signup\\page.tsx": {
+    "mtime": 1777990977.0036795,
+    "ast_hash": "19dc5781f883bda22a870c1d6119ad28",
+    "semantic_hash": "19dc5781f883bda22a870c1d6119ad28"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\app\\(dashboard)\\dashboard\\[documentId]\\chat\\chat-client.tsx": {
+    "mtime": 1779867331.6396403,
+    "ast_hash": "93c756262c969f1645325d9d5d96859f",
+    "semantic_hash": "93c756262c969f1645325d9d5d96859f"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\app\\(dashboard)\\dashboard\\[documentId]\\chat\\page.tsx": {
+    "mtime": 1779865990.1805751,
+    "ast_hash": "f45efd8fcae509ae56bcc5dfa1af4f39",
+    "semantic_hash": "f45efd8fcae509ae56bcc5dfa1af4f39"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\app\\(dashboard)\\dashboard\\actions.ts": {
+    "mtime": 1779632163.1109667,
+    "ast_hash": "05efaa8c54aee99128fa982267e3f26e",
+    "semantic_hash": "05efaa8c54aee99128fa982267e3f26e"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\app\\(dashboard)\\dashboard\\dashboard-client.tsx": {
+    "mtime": 1779866365.7197523,
+    "ast_hash": "ea0f2d7559f26ce51a3c7bb6844393f9",
+    "semantic_hash": "ea0f2d7559f26ce51a3c7bb6844393f9"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\app\\(dashboard)\\dashboard\\page.tsx": {
+    "mtime": 1778916743.6668096,
+    "ast_hash": "a7f522644b09fe48b8c38bf2f1f85cf7",
+    "semantic_hash": "a7f522644b09fe48b8c38bf2f1f85cf7"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\app\\(dashboard)\\layout.tsx": {
+    "mtime": 1777991003.2329578,
+    "ast_hash": "d83dfef3fae9a5388f4e6473ceae8178",
+    "semantic_hash": "d83dfef3fae9a5388f4e6473ceae8178"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\app\\api\\chat\\route.ts": {
+    "mtime": 1779867763.359029,
+    "ast_hash": "7eab8c29cf187a60a180ee9229fdd04e",
+    "semantic_hash": "7eab8c29cf187a60a180ee9229fdd04e"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\app\\api\\embed-document\\route.ts": {
+    "mtime": 1779007597.541821,
+    "ast_hash": "bc834c1e5078b1f32e9efc42698160c2",
+    "semantic_hash": "bc834c1e5078b1f32e9efc42698160c2"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\app\\api\\process-document\\route.ts": {
+    "mtime": 1779007373.0421224,
+    "ast_hash": "67b118b3640f13b6c410fca553635e4b",
+    "semantic_hash": "67b118b3640f13b6c410fca553635e4b"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\app\\api\\upload\\route.ts": {
+    "mtime": 1778916914.2678578,
+    "ast_hash": "a4cfd93541588d844bb24db1fcddb56a",
+    "semantic_hash": "a4cfd93541588d844bb24db1fcddb56a"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\app\\auth\\callback\\route.ts": {
+    "mtime": 1777990937.3280132,
+    "ast_hash": "fd6a48a2c03efaf4d38538227b4d5007",
+    "semantic_hash": "fd6a48a2c03efaf4d38538227b4d5007"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\app\\layout.tsx": {
+    "mtime": 1777708758.9855726,
+    "ast_hash": "7ea66acf5e520d1014bc195658415abc",
+    "semantic_hash": "7ea66acf5e520d1014bc195658415abc"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\app\\page.tsx": {
+    "mtime": 1777708879.4033687,
+    "ast_hash": "638f5e7a546a56b44b3ea3e919a78a56",
+    "semantic_hash": "638f5e7a546a56b44b3ea3e919a78a56"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\components\\ui\\avatar.tsx": {
+    "mtime": 1777708714.6798153,
+    "ast_hash": "8b41492907a73176027427a3f0fd2302",
+    "semantic_hash": "8b41492907a73176027427a3f0fd2302"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\components\\ui\\badge.tsx": {
+    "mtime": 1777708714.752149,
+    "ast_hash": "e4ec840217040d5630ee6ed7213a1d72",
+    "semantic_hash": "e4ec840217040d5630ee6ed7213a1d72"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\components\\ui\\button.tsx": {
+    "mtime": 1777708362.1906798,
+    "ast_hash": "705bf3552a39e0c722665ccbecb30654",
+    "semantic_hash": "705bf3552a39e0c722665ccbecb30654"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\components\\ui\\card.tsx": {
+    "mtime": 1777708714.4561675,
+    "ast_hash": "77a10bd948ca424972a28e704a3df604",
+    "semantic_hash": "77a10bd948ca424972a28e704a3df604"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\components\\ui\\dialog.tsx": {
+    "mtime": 1778916688.3488443,
+    "ast_hash": "d9618a63d34473ec512321cc12d43692",
+    "semantic_hash": "d9618a63d34473ec512321cc12d43692"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\components\\ui\\input.tsx": {
+    "mtime": 1777708714.539064,
+    "ast_hash": "0607b02d99a2e92f9509223f36ccc6ec",
+    "semantic_hash": "0607b02d99a2e92f9509223f36ccc6ec"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\components\\ui\\label.tsx": {
+    "mtime": 1777708714.600881,
+    "ast_hash": "a70440da86bfc6a07f15197cca48cb08",
+    "semantic_hash": "a70440da86bfc6a07f15197cca48cb08"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\components\\ui\\progress.tsx": {
+    "mtime": 1778916688.0990074,
+    "ast_hash": "aa71e8ceb68b33af5ed5799f42cd873e",
+    "semantic_hash": "aa71e8ceb68b33af5ed5799f42cd873e"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\components\\ui\\separator.tsx": {
+    "mtime": 1777708714.832332,
+    "ast_hash": "3de2dca3e47ab29c4b1f632671545628",
+    "semantic_hash": "3de2dca3e47ab29c4b1f632671545628"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\components\\upload-modal.tsx": {
+    "mtime": 1779002740.3884063,
+    "ast_hash": "41d90f657ff51f0e01d6a5e32ecd85d1",
+    "semantic_hash": "41d90f657ff51f0e01d6a5e32ecd85d1"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\lib\\chunker.ts": {
+    "mtime": 1778918159.0218499,
+    "ast_hash": "e86191150cc34656b0074701f92513e7",
+    "semantic_hash": "e86191150cc34656b0074701f92513e7"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\lib\\pdf-extract.ts": {
+    "mtime": 1779002609.6374717,
+    "ast_hash": "5f88ffdfaec4a37a64e65f0a8fad18c3",
+    "semantic_hash": "5f88ffdfaec4a37a64e65f0a8fad18c3"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\lib\\search.ts": {
+    "mtime": 1779865967.7339635,
+    "ast_hash": "07a89d53acef91810d69ad2743a55e0c",
+    "semantic_hash": "07a89d53acef91810d69ad2743a55e0c"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\lib\\supabase\\admin.ts": {
+    "mtime": 1778943663.0025773,
+    "ast_hash": "fe8e9b8864d95010577eae147e32b90f",
+    "semantic_hash": "fe8e9b8864d95010577eae147e32b90f"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\lib\\supabase\\client.ts": {
+    "mtime": 1777715566.4545202,
+    "ast_hash": "d8647a758847f0af2f42aadbc269b833",
+    "semantic_hash": "d8647a758847f0af2f42aadbc269b833"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\lib\\supabase\\proxy.ts": {
+    "mtime": 1777715705.7694495,
+    "ast_hash": "60e943f36453b46993a891685917dcf3",
+    "semantic_hash": "60e943f36453b46993a891685917dcf3"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\lib\\supabase\\server.ts": {
+    "mtime": 1777715569.7667992,
+    "ast_hash": "bd3a5eb587bc75cd3d945b45ea4e21e4",
+    "semantic_hash": "bd3a5eb587bc75cd3d945b45ea4e21e4"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\lib\\types.ts": {
+    "mtime": 1778916403.8554306,
+    "ast_hash": "8d16929c3cc5698aacd652634d3236da",
+    "semantic_hash": "8d16929c3cc5698aacd652634d3236da"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\lib\\utils.ts": {
+    "mtime": 1777708362.2587051,
+    "ast_hash": "5a6fd53fdcf2be529e9cc0b718fde352",
+    "semantic_hash": "5a6fd53fdcf2be529e9cc0b718fde352"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\src\\middleware.ts": {
+    "mtime": 1777715708.3031077,
+    "ast_hash": "a219c735bae99c7bde4666a7b1f71ece",
+    "semantic_hash": "a219c735bae99c7bde4666a7b1f71ece"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\supabase\\migrations\\001_schema.sql": {
+    "mtime": 1778916390.1546102,
+    "ast_hash": "a579f296bc07524f119d88427676d735",
+    "semantic_hash": "a579f296bc07524f119d88427676d735"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\supabase\\migrations\\002_match_chunks.sql": {
+    "mtime": 1779865955.0497034,
+    "ast_hash": "53cb0fe093a509c40217dc600375b146",
+    "semantic_hash": "53cb0fe093a509c40217dc600375b146"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\test-pdf.mjs": {
+    "mtime": 1778942899.665855,
+    "ast_hash": "b2f2fdba8d7ef18364a88e8dd06980a4",
+    "semantic_hash": "b2f2fdba8d7ef18364a88e8dd06980a4"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\tsconfig.json": {
+    "mtime": 1777708235.7455063,
+    "ast_hash": "0cf97a81150d3b8904f285780896980d",
+    "semantic_hash": "0cf97a81150d3b8904f285780896980d"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\APP_MAP.md": {
+    "mtime": 1779630899.1300354,
+    "ast_hash": "2fcfff8ec077182af30d48344473dbc4",
+    "semantic_hash": "2fcfff8ec077182af30d48344473dbc4"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\CHECKLIST.md": {
+    "mtime": 1779006639.7711225,
+    "ast_hash": "5915f930a236e513b71a34f063291d20",
+    "semantic_hash": "5915f930a236e513b71a34f063291d20"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\README.md": {
+    "mtime": 1777708165.5185683,
+    "ast_hash": "f15aaa42d5d299d091b1171097ea56ad",
+    "semantic_hash": "f15aaa42d5d299d091b1171097ea56ad"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\plan.md": {
+    "mtime": 1779005519.9402049,
+    "ast_hash": "754a39736fbfa4ae51a585656188cabd",
+    "semantic_hash": "754a39736fbfa4ae51a585656188cabd"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\test.pdf": {
+    "mtime": 1766213082.1463351,
+    "ast_hash": "ffc8b02b4d4b66b27cd6b907766b67d9",
+    "semantic_hash": "ffc8b02b4d4b66b27cd6b907766b67d9"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\public\\file.svg": {
+    "mtime": 1777708165.5405934,
+    "ast_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71",
+    "semantic_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\public\\globe.svg": {
+    "mtime": 1777708165.5494661,
+    "ast_hash": "2aaafa6a49b6563925fe440891e32717",
+    "semantic_hash": "2aaafa6a49b6563925fe440891e32717"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\public\\next.svg": {
+    "mtime": 1777708165.558954,
+    "ast_hash": "8e061864f388b47f33a1c3780831193e",
+    "semantic_hash": "8e061864f388b47f33a1c3780831193e"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\public\\vercel.svg": {
+    "mtime": 1777708165.565463,
+    "ast_hash": "c0af2f507b369b085b35ef4bbe3bcf1e",
+    "semantic_hash": "c0af2f507b369b085b35ef4bbe3bcf1e"
+  },
+  "D:\\Fariz\\Upwork\\DocuChat\\public\\window.svg": {
+    "mtime": 1777708165.5684836,
+    "ast_hash": "a2760511c65806022ad20adf74370ff3",
+    "semantic_hash": "a2760511c65806022ad20adf74370ff3"
+  },
+  "D:\\Fariz\\Upwork\\DocuChatPythonService\\app\\__init__.py": {
+    "mtime": 1779003337.5595002,
+    "ast_hash": "9188e2a5127b113b9f92a383954afccb",
+    "semantic_hash": "9188e2a5127b113b9f92a383954afccb"
+  },
+  "D:\\Fariz\\Upwork\\DocuChatPythonService\\app\\main.py": {
+    "mtime": 1779006111.6532495,
+    "ast_hash": "307ac6421be13c29b97768ad9ca0f521",
+    "semantic_hash": "307ac6421be13c29b97768ad9ca0f521"
+  },
+  "D:\\Fariz\\Upwork\\DocuChatPythonService\\app\\routers\\__init__.py": {
+    "mtime": 1779003433.584388,
+    "ast_hash": "0a9db90bcbc0b470c1c11eb117642944",
+    "semantic_hash": "0a9db90bcbc0b470c1c11eb117642944"
+  },
+  "D:\\Fariz\\Upwork\\DocuChatPythonService\\app\\routers\\embed.py": {
+    "mtime": 1779006630.6324425,
+    "ast_hash": "266b58fb232ae7fc9ffa25a497cd1fce",
+    "semantic_hash": "266b58fb232ae7fc9ffa25a497cd1fce"
+  },
+  "D:\\Fariz\\Upwork\\DocuChatPythonService\\app\\routers\\pdf.py": {
+    "mtime": 1779004315.7389045,
+    "ast_hash": "c97788374700ef8e011b1af272e3e172",
+    "semantic_hash": "c97788374700ef8e011b1af272e3e172"
+  },
+  "D:\\Fariz\\Upwork\\DocuChatPythonService\\app\\routers\\process.py": {
+    "mtime": 1779008921.376973,
+    "ast_hash": "d0a25263069727d4395d78606d78d27f",
+    "semantic_hash": "d0a25263069727d4395d78606d78d27f"
+  },
+  "D:\\Fariz\\Upwork\\DocuChatPythonService\\README.md": {
+    "mtime": 1779631797.7257984,
+    "ast_hash": "65b48d71bfd79b5058a7485ec5e1eb28",
+    "semantic_hash": "65b48d71bfd79b5058a7485ec5e1eb28"
+  },
+  "D:\\Fariz\\Upwork\\DocuChatPythonService\\requirements.txt": {
+    "mtime": 1779006113.6723635,
+    "ast_hash": "4015917ae1cc114e2a39a13428aed1c5",
+    "semantic_hash": "4015917ae1cc114e2a39a13428aed1c5"
+  }
+}

@@ -1,0 +1,1669 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {
+    "hyperedges": [
+      {
+        "id": "hyperedge_pdf_pipeline",
+        "label": "PDF Extraction Pipeline",
+        "nodes": [
+          "readme_process_document_worker",
+          "readme_pdf_extract_endpoint",
+          "readme_supabase_signed_url"
+        ],
+        "relation": "participates_in",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "README.md",
+        "source_location": "line 50-102"
+      },
+      {
+        "id": "hyperedge_langchain_rag_stack",
+        "label": "LangChain RAG Stack",
+        "nodes": [
+          "requirements_langchain",
+          "requirements_langchain_core",
+          "requirements_langchain_community",
+          "requirements_langchain_google_genai"
+        ],
+        "relation": "participates_in",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "requirements.txt",
+        "source_location": "line 11-14"
+      },
+      {
+        "id": "hyperedge_fastapi_service_core",
+        "label": "FastAPI Service Core",
+        "nodes": [
+          "readme_fastapi_microservice",
+          "readme_app_main",
+          "readme_app_routers_pdf"
+        ],
+        "relation": "participates_in",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "README.md",
+        "source_location": "line 3-17"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "app/__init__.py",
+      "source_location": "L1",
+      "id": "app_init",
+      "community": 8,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "main.py",
+      "file_type": "code",
+      "source_file": "app/main.py",
+      "source_location": "L1",
+      "id": "app_main",
+      "community": 7,
+      "norm_label": "main.py"
+    },
+    {
+      "label": "health()",
+      "file_type": "code",
+      "source_file": "app/main.py",
+      "source_location": "L19",
+      "id": "app_main_health",
+      "community": 7,
+      "norm_label": "health()"
+    },
+    {
+      "label": "Liveness probe \u2014 returns 200 when the service is up.",
+      "file_type": "rationale",
+      "source_file": "app/main.py",
+      "source_location": "L20",
+      "id": "app_main_rationale_20",
+      "community": 7,
+      "norm_label": "liveness probe \u2014 returns 200 when the service is up."
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "app/routers/__init__.py",
+      "source_location": "L1",
+      "id": "routers_init",
+      "community": 11,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "embed.py",
+      "file_type": "code",
+      "source_file": "app/routers/embed.py",
+      "source_location": "L1",
+      "id": "routers_embed",
+      "community": 4,
+      "norm_label": "embed.py"
+    },
+    {
+      "label": "EmbedRequest",
+      "file_type": "code",
+      "source_file": "app/routers/embed.py",
+      "source_location": "L20",
+      "id": "routers_embed_embedrequest",
+      "community": 4,
+      "norm_label": "embedrequest"
+    },
+    {
+      "label": "BaseModel",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "basemodel",
+      "community": 1,
+      "norm_label": "basemodel"
+    },
+    {
+      "label": "EmbedResponse",
+      "file_type": "code",
+      "source_file": "app/routers/embed.py",
+      "source_location": "L25",
+      "id": "routers_embed_embedresponse",
+      "community": 4,
+      "norm_label": "embedresponse"
+    },
+    {
+      "label": "embed_texts()",
+      "file_type": "code",
+      "source_file": "app/routers/embed.py",
+      "source_location": "L33",
+      "id": "routers_embed_embed_texts",
+      "community": 4,
+      "norm_label": "embed_texts()"
+    },
+    {
+      "label": "Batch of text chunks to embed. Keep len(texts) \u2264 20 to avoid rate limits.",
+      "file_type": "rationale",
+      "source_file": "app/routers/embed.py",
+      "source_location": "L21",
+      "id": "routers_embed_rationale_21",
+      "community": 4,
+      "norm_label": "batch of text chunks to embed. keep len(texts) \u2264 20 to avoid rate limits."
+    },
+    {
+      "label": "Generate Gemini embeddings for a batch of text chunks.      Called by: Next.js p",
+      "file_type": "rationale",
+      "source_file": "app/routers/embed.py",
+      "source_location": "L34",
+      "id": "routers_embed_rationale_34",
+      "community": 4,
+      "norm_label": "generate gemini embeddings for a batch of text chunks.      called by: next.js p"
+    },
+    {
+      "label": "pdf.py",
+      "file_type": "code",
+      "source_file": "app/routers/pdf.py",
+      "source_location": "L1",
+      "id": "routers_pdf",
+      "community": 5,
+      "norm_label": "pdf.py"
+    },
+    {
+      "label": "ExtractRequest",
+      "file_type": "code",
+      "source_file": "app/routers/pdf.py",
+      "source_location": "L14",
+      "id": "routers_pdf_extractrequest",
+      "community": 5,
+      "norm_label": "extractrequest"
+    },
+    {
+      "label": "ExtractResponse",
+      "file_type": "code",
+      "source_file": "app/routers/pdf.py",
+      "source_location": "L19",
+      "id": "routers_pdf_extractresponse",
+      "community": 5,
+      "norm_label": "extractresponse"
+    },
+    {
+      "label": "extract_pdf()",
+      "file_type": "code",
+      "source_file": "app/routers/pdf.py",
+      "source_location": "L28",
+      "id": "routers_pdf_extract_pdf",
+      "community": 5,
+      "norm_label": "extract_pdf()"
+    },
+    {
+      "label": "Body sent by the Next.js route handler.",
+      "file_type": "rationale",
+      "source_file": "app/routers/pdf.py",
+      "source_location": "L15",
+      "id": "routers_pdf_rationale_15",
+      "community": 5,
+      "norm_label": "body sent by the next.js route handler."
+    },
+    {
+      "label": "Download a PDF from a signed URL and return its extracted text.      Called by:",
+      "file_type": "rationale",
+      "source_file": "app/routers/pdf.py",
+      "source_location": "L29",
+      "id": "routers_pdf_rationale_29",
+      "community": 5,
+      "norm_label": "download a pdf from a signed url and return its extracted text.      called by:"
+    },
+    {
+      "label": "process.py",
+      "file_type": "code",
+      "source_file": "app/routers/process.py",
+      "source_location": "L1",
+      "id": "routers_process",
+      "community": 1,
+      "norm_label": "process.py"
+    },
+    {
+      "label": "_get_embeddings()",
+      "file_type": "code",
+      "source_file": "app/routers/process.py",
+      "source_location": "L28",
+      "id": "routers_process_get_embeddings",
+      "community": 1,
+      "norm_label": "_get_embeddings()"
+    },
+    {
+      "label": "GoogleGenerativeAIEmbeddings",
+      "file_type": "code",
+      "source_file": "app/routers/process.py",
+      "source_location": "L28",
+      "id": "googlegenerativeaiembeddings",
+      "community": 2,
+      "norm_label": "googlegenerativeaiembeddings"
+    },
+    {
+      "label": "_get_supabase()",
+      "file_type": "code",
+      "source_file": "app/routers/process.py",
+      "source_location": "L37",
+      "id": "routers_process_get_supabase",
+      "community": 1,
+      "norm_label": "_get_supabase()"
+    },
+    {
+      "label": "Client",
+      "file_type": "code",
+      "source_file": "app/routers/process.py",
+      "source_location": "L37",
+      "id": "client",
+      "community": 2,
+      "norm_label": "client"
+    },
+    {
+      "label": "ProcessRequest",
+      "file_type": "code",
+      "source_file": "app/routers/process.py",
+      "source_location": "L46",
+      "id": "routers_process_processrequest",
+      "community": 1,
+      "norm_label": "processrequest"
+    },
+    {
+      "label": "ProcessResponse",
+      "file_type": "code",
+      "source_file": "app/routers/process.py",
+      "source_location": "L51",
+      "id": "routers_process_processresponse",
+      "community": 1,
+      "norm_label": "processresponse"
+    },
+    {
+      "label": "_embed_with_retry()",
+      "file_type": "code",
+      "source_file": "app/routers/process.py",
+      "source_location": "L62",
+      "id": "routers_process_embed_with_retry",
+      "community": 2,
+      "norm_label": "_embed_with_retry()"
+    },
+    {
+      "label": "str",
+      "file_type": "code",
+      "source_file": "app/routers/process.py",
+      "source_location": "L62",
+      "id": "str",
+      "community": 2,
+      "norm_label": "str"
+    },
+    {
+      "label": "int",
+      "file_type": "code",
+      "source_file": "app/routers/process.py",
+      "source_location": "L62",
+      "id": "int",
+      "community": 2,
+      "norm_label": "int"
+    },
+    {
+      "label": "float",
+      "file_type": "code",
+      "source_file": "app/routers/process.py",
+      "source_location": "L62",
+      "id": "float",
+      "community": 2,
+      "norm_label": "float"
+    },
+    {
+      "label": "process_document()",
+      "file_type": "code",
+      "source_file": "app/routers/process.py",
+      "source_location": "L96",
+      "id": "routers_process_process_document",
+      "community": 1,
+      "norm_label": "process_document()"
+    },
+    {
+      "label": "_mark_failed()",
+      "file_type": "code",
+      "source_file": "app/routers/process.py",
+      "source_location": "L229",
+      "id": "routers_process_mark_failed",
+      "community": 2,
+      "norm_label": "_mark_failed()"
+    },
+    {
+      "label": "ReEmbedRequest",
+      "file_type": "code",
+      "source_file": "app/routers/process.py",
+      "source_location": "L238",
+      "id": "routers_process_reembedrequest",
+      "community": 1,
+      "norm_label": "reembedrequest"
+    },
+    {
+      "label": "ReEmbedResponse",
+      "file_type": "code",
+      "source_file": "app/routers/process.py",
+      "source_location": "L242",
+      "id": "routers_process_reembedresponse",
+      "community": 1,
+      "norm_label": "reembedresponse"
+    },
+    {
+      "label": "embed_remaining()",
+      "file_type": "code",
+      "source_file": "app/routers/process.py",
+      "source_location": "L249",
+      "id": "routers_process_embed_remaining",
+      "community": 1,
+      "norm_label": "embed_remaining()"
+    },
+    {
+      "label": "Call aembed_documents() with exponential backoff on 429 RESOURCE_EXHAUSTED.",
+      "file_type": "rationale",
+      "source_file": "app/routers/process.py",
+      "source_location": "L67",
+      "id": "routers_process_rationale_67",
+      "community": 2,
+      "norm_label": "call aembed_documents() with exponential backoff on 429 resource_exhausted."
+    },
+    {
+      "label": "Full RAG pipeline for one document \u2014 runs entirely in Python.      Steps:",
+      "file_type": "rationale",
+      "source_file": "app/routers/process.py",
+      "source_location": "L97",
+      "id": "routers_process_rationale_97",
+      "community": 1,
+      "norm_label": "full rag pipeline for one document \u2014 runs entirely in python.      steps:"
+    },
+    {
+      "label": "Embed all chunks with embedding=NULL for a document.     Useful when full /proce",
+      "file_type": "rationale",
+      "source_file": "app/routers/process.py",
+      "source_location": "L250",
+      "id": "routers_process_rationale_250",
+      "community": 1,
+      "norm_label": "embed all chunks with embedding=null for a document.     useful when full /proce"
+    },
+    {
+      "label": "# IMPORTANT: always range(0, BATCH-1) \u2014 never advance offset.",
+      "file_type": "rationale",
+      "source_file": "app/routers/process.py",
+      "source_location": "L186",
+      "id": "routers_process_rationale_186",
+      "community": 1,
+      "norm_label": "# important: always range(0, batch-1) \u2014 never advance offset."
+    },
+    {
+      "label": "DocuChat Python PDF Service",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "line 1",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_docuchat_python_service",
+      "community": 0,
+      "norm_label": "docuchat python pdf service"
+    },
+    {
+      "label": "FastAPI Microservice",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": "line 3",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_fastapi_microservice",
+      "community": 0,
+      "norm_label": "fastapi microservice"
+    },
+    {
+      "label": "PDF Text Extraction",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": "line 3",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_pdf_extraction",
+      "community": 3,
+      "norm_label": "pdf text extraction"
+    },
+    {
+      "label": "DocuChat Next.js Frontend",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": "line 3",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_nextjs_frontend",
+      "community": 0,
+      "norm_label": "docuchat next.js frontend"
+    },
+    {
+      "label": "pypdf Library",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": "line 7",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_pypdf",
+      "community": 6,
+      "norm_label": "pypdf library"
+    },
+    {
+      "label": "PDF.js WASM Engine",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": "line 7",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_pdfjs_wasm",
+      "community": 6,
+      "norm_label": "pdf.js wasm engine"
+    },
+    {
+      "label": "Rationale: pypdf over PDF.js",
+      "file_type": "rationale",
+      "source_file": "README.md",
+      "source_location": "line 6-7",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_rationale_pypdf",
+      "community": 6,
+      "norm_label": "rationale: pypdf over pdf.js"
+    },
+    {
+      "label": "app/main.py \u2014 FastAPI App + Health Check",
+      "file_type": "code",
+      "source_file": "README.md",
+      "source_location": "line 15",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_app_main",
+      "community": 0,
+      "norm_label": "app/main.py \u2014 fastapi app + health check"
+    },
+    {
+      "label": "app/routers/pdf.py \u2014 PDF Extract Endpoint",
+      "file_type": "code",
+      "source_file": "README.md",
+      "source_location": "line 17",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_app_routers_pdf",
+      "community": 0,
+      "norm_label": "app/routers/pdf.py \u2014 pdf extract endpoint"
+    },
+    {
+      "label": "POST /pdf/extract Endpoint",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": "line 48",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_pdf_extract_endpoint",
+      "community": 0,
+      "norm_label": "post /pdf/extract endpoint"
+    },
+    {
+      "label": "Supabase Signed URL",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": "line 60",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_supabase_signed_url",
+      "community": 0,
+      "norm_label": "supabase signed url"
+    },
+    {
+      "label": "Next.js process-document Background Worker",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": "line 50",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_process_document_worker",
+      "community": 0,
+      "norm_label": "next.js process-document background worker"
+    },
+    {
+      "label": "Railway Production Deployment",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": "line 107",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_railway_deployment",
+      "community": 0,
+      "norm_label": "railway production deployment"
+    },
+    {
+      "label": "Uvicorn ASGI Server",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": "line 38",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_uvicorn",
+      "community": 0,
+      "norm_label": "uvicorn asgi server"
+    },
+    {
+      "label": "Planned: POST /pdf/ocr (Tesseract OCR)",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": "line 124",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_ocr_planned",
+      "community": 3,
+      "norm_label": "planned: post /pdf/ocr (tesseract ocr)"
+    },
+    {
+      "label": "Planned: POST /pdf/metadata",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": "line 125",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_pdf_metadata_planned",
+      "community": 3,
+      "norm_label": "planned: post /pdf/metadata"
+    },
+    {
+      "label": "fastapi>=0.111.0",
+      "file_type": "concept",
+      "source_file": "requirements.txt",
+      "source_location": "line 1",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "requirements_fastapi",
+      "community": 0,
+      "norm_label": "fastapi>=0.111.0"
+    },
+    {
+      "label": "uvicorn[standard]>=0.29.0",
+      "file_type": "concept",
+      "source_file": "requirements.txt",
+      "source_location": "line 2",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "requirements_uvicorn",
+      "community": 0,
+      "norm_label": "uvicorn[standard]>=0.29.0"
+    },
+    {
+      "label": "httpx>=0.27.0",
+      "file_type": "concept",
+      "source_file": "requirements.txt",
+      "source_location": "line 3",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "requirements_httpx",
+      "community": 0,
+      "norm_label": "httpx>=0.27.0"
+    },
+    {
+      "label": "python-multipart>=0.0.9",
+      "file_type": "concept",
+      "source_file": "requirements.txt",
+      "source_location": "line 4",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "requirements_python_multipart",
+      "community": 10,
+      "norm_label": "python-multipart>=0.0.9"
+    },
+    {
+      "label": "python-dotenv>=1.0.0",
+      "file_type": "concept",
+      "source_file": "requirements.txt",
+      "source_location": "line 5",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "requirements_python_dotenv",
+      "community": 9,
+      "norm_label": "python-dotenv>=1.0.0"
+    },
+    {
+      "label": "pypdf>=4.2.0",
+      "file_type": "concept",
+      "source_file": "requirements.txt",
+      "source_location": "line 8",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "requirements_pypdf",
+      "community": 6,
+      "norm_label": "pypdf>=4.2.0"
+    },
+    {
+      "label": "langchain>=0.2.0",
+      "file_type": "concept",
+      "source_file": "requirements.txt",
+      "source_location": "line 11",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "requirements_langchain",
+      "community": 3,
+      "norm_label": "langchain>=0.2.0"
+    },
+    {
+      "label": "langchain-core>=0.2.0",
+      "file_type": "concept",
+      "source_file": "requirements.txt",
+      "source_location": "line 12",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "requirements_langchain_core",
+      "community": 3,
+      "norm_label": "langchain-core>=0.2.0"
+    },
+    {
+      "label": "langchain-community>=0.2.0",
+      "file_type": "concept",
+      "source_file": "requirements.txt",
+      "source_location": "line 13",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "requirements_langchain_community",
+      "community": 3,
+      "norm_label": "langchain-community>=0.2.0"
+    },
+    {
+      "label": "langchain-google-genai>=1.0.0",
+      "file_type": "concept",
+      "source_file": "requirements.txt",
+      "source_location": "line 14",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "requirements_langchain_google_genai",
+      "community": 3,
+      "norm_label": "langchain-google-genai>=1.0.0"
+    },
+    {
+      "label": "supabase>=2.0.0",
+      "file_type": "concept",
+      "source_file": "requirements.txt",
+      "source_location": "line 15",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "requirements_supabase",
+      "community": 0,
+      "norm_label": "supabase>=2.0.0"
+    },
+    {
+      "label": "RAG / LangChain Ecosystem (Ready)",
+      "file_type": "concept",
+      "source_file": "requirements.txt",
+      "source_location": "line 10",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "requirements_rag_ecosystem",
+      "community": 3,
+      "norm_label": "rag / langchain ecosystem (ready)"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/main.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "app_main",
+      "target": "app_main_health",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "app/main.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "app_main_rationale_20",
+      "target": "app_main_health",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/embed.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "routers_embed",
+      "target": "routers_embed_embed_texts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/embed.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "routers_embed",
+      "target": "routers_embed_embedrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/embed.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "routers_embed",
+      "target": "routers_embed_embedresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/embed.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "routers_embed_embed_texts",
+      "target": "routers_embed_embedrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/embed.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "routers_embed_embedrequest",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/embed.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "routers_embed_rationale_21",
+      "target": "routers_embed_embedrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/embed.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "routers_embed_embedresponse",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/pdf.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "routers_pdf_extractrequest",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/pdf.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "routers_pdf_extractresponse",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "routers_process_processrequest",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "routers_process_processresponse",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L238",
+      "weight": 1.0,
+      "source": "routers_process_reembedrequest",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L242",
+      "weight": 1.0,
+      "source": "routers_process_reembedresponse",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/embed.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "routers_embed_embed_texts",
+      "target": "routers_embed_embedresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/embed.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "routers_embed_rationale_34",
+      "target": "routers_embed_embed_texts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/pdf.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "routers_pdf",
+      "target": "routers_pdf_extract_pdf",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/pdf.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "routers_pdf",
+      "target": "routers_pdf_extractrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/pdf.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "routers_pdf",
+      "target": "routers_pdf_extractresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/pdf.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "routers_pdf_extract_pdf",
+      "target": "routers_pdf_extractrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/pdf.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "routers_pdf_rationale_15",
+      "target": "routers_pdf_extractrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/pdf.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "routers_pdf_extract_pdf",
+      "target": "routers_pdf_extractresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/pdf.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "routers_pdf_rationale_29",
+      "target": "routers_pdf_extract_pdf",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L249",
+      "weight": 1.0,
+      "source": "routers_process",
+      "target": "routers_process_embed_remaining",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "routers_process",
+      "target": "routers_process_embed_with_retry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "routers_process",
+      "target": "routers_process_get_embeddings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "routers_process",
+      "target": "routers_process_get_supabase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L229",
+      "weight": 1.0,
+      "source": "routers_process",
+      "target": "routers_process_mark_failed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L96",
+      "weight": 1.0,
+      "source": "routers_process",
+      "target": "routers_process_process_document",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "routers_process",
+      "target": "routers_process_processrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "routers_process",
+      "target": "routers_process_processresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L238",
+      "weight": 1.0,
+      "source": "routers_process",
+      "target": "routers_process_reembedrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L242",
+      "weight": 1.0,
+      "source": "routers_process",
+      "target": "routers_process_reembedresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L186",
+      "weight": 1.0,
+      "source": "routers_process_rationale_186",
+      "target": "routers_process",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L256",
+      "weight": 1.0,
+      "source": "routers_process_embed_remaining",
+      "target": "routers_process_get_embeddings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "routers_process_get_embeddings",
+      "target": "googlegenerativeaiembeddings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L110",
+      "weight": 1.0,
+      "source": "routers_process_process_document",
+      "target": "routers_process_get_embeddings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "routers_process_embed_with_retry",
+      "target": "googlegenerativeaiembeddings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L255",
+      "weight": 1.0,
+      "source": "routers_process_embed_remaining",
+      "target": "routers_process_get_supabase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "routers_process_get_supabase",
+      "target": "client",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L109",
+      "weight": 1.0,
+      "source": "routers_process_process_document",
+      "target": "routers_process_get_supabase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L229",
+      "weight": 1.0,
+      "source": "routers_process_mark_failed",
+      "target": "client",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L96",
+      "weight": 1.0,
+      "source": "routers_process_process_document",
+      "target": "routers_process_processrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L96",
+      "weight": 1.0,
+      "source": "routers_process_process_document",
+      "target": "routers_process_processresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L274",
+      "weight": 1.0,
+      "source": "routers_process_embed_remaining",
+      "target": "routers_process_embed_with_retry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "routers_process_embed_with_retry",
+      "target": "float",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "routers_process_embed_with_retry",
+      "target": "int",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "routers_process_embed_with_retry",
+      "target": "str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L206",
+      "weight": 1.0,
+      "source": "routers_process_process_document",
+      "target": "routers_process_embed_with_retry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L67",
+      "weight": 1.0,
+      "source": "routers_process_rationale_67",
+      "target": "routers_process_embed_with_retry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L229",
+      "weight": 1.0,
+      "source": "routers_process_mark_failed",
+      "target": "str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L118",
+      "weight": 1.0,
+      "source": "routers_process_process_document",
+      "target": "routers_process_mark_failed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "routers_process_rationale_97",
+      "target": "routers_process_process_document",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L249",
+      "weight": 1.0,
+      "source": "routers_process_embed_remaining",
+      "target": "routers_process_reembedrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L249",
+      "weight": 1.0,
+      "source": "routers_process_embed_remaining",
+      "target": "routers_process_reembedresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "app/routers/process.py",
+      "source_location": "L250",
+      "weight": 1.0,
+      "source": "routers_process_rationale_250",
+      "target": "routers_process_embed_remaining",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 15",
+      "weight": 1.0,
+      "source": "readme_docuchat_python_service",
+      "target": "readme_app_main"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 17",
+      "weight": 1.0,
+      "source": "readme_docuchat_python_service",
+      "target": "readme_app_routers_pdf"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 3",
+      "weight": 1.0,
+      "source": "readme_docuchat_python_service",
+      "target": "readme_fastapi_microservice"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 3",
+      "weight": 1.0,
+      "source": "readme_docuchat_python_service",
+      "target": "readme_nextjs_frontend"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 3",
+      "weight": 1.0,
+      "source": "readme_docuchat_python_service",
+      "target": "readme_pdf_extraction"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 107",
+      "weight": 1.0,
+      "source": "readme_docuchat_python_service",
+      "target": "readme_railway_deployment"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 6",
+      "weight": 1.0,
+      "source": "readme_docuchat_python_service",
+      "target": "readme_rationale_pypdf"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 38",
+      "weight": 1.0,
+      "source": "readme_docuchat_python_service",
+      "target": "readme_uvicorn"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "requirements.txt",
+      "source_location": "line 1",
+      "weight": 1.0,
+      "source": "readme_fastapi_microservice",
+      "target": "requirements_fastapi"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 124",
+      "weight": 1.0,
+      "source": "readme_ocr_planned",
+      "target": "readme_pdf_extraction"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "requirements.txt",
+      "source_location": "line 10",
+      "weight": 0.65,
+      "source": "readme_pdf_extraction",
+      "target": "requirements_rag_ecosystem"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 125",
+      "weight": 1.0,
+      "source": "readme_pdf_metadata_planned",
+      "target": "readme_pdf_extraction"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 50",
+      "weight": 1.0,
+      "source": "readme_nextjs_frontend",
+      "target": "readme_process_document_worker"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "requirements.txt",
+      "source_location": "line 8",
+      "weight": 1.0,
+      "source": "readme_pypdf",
+      "target": "requirements_pypdf"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 7",
+      "weight": 1.0,
+      "source": "readme_rationale_pypdf",
+      "target": "readme_pypdf"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 7",
+      "weight": 1.0,
+      "source": "readme_rationale_pypdf",
+      "target": "readme_pdfjs_wasm"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 48",
+      "weight": 1.0,
+      "source": "readme_app_routers_pdf",
+      "target": "readme_pdf_extract_endpoint"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 60",
+      "weight": 1.0,
+      "source": "readme_pdf_extract_endpoint",
+      "target": "readme_supabase_signed_url"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 50",
+      "weight": 1.0,
+      "source": "readme_process_document_worker",
+      "target": "readme_pdf_extract_endpoint"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 88",
+      "weight": 1.0,
+      "source": "readme_process_document_worker",
+      "target": "readme_supabase_signed_url"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "requirements.txt",
+      "source_location": "line 3",
+      "weight": 0.75,
+      "source": "requirements_httpx",
+      "target": "readme_supabase_signed_url"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "requirements.txt",
+      "source_location": "line 15",
+      "weight": 0.85,
+      "source": "requirements_supabase",
+      "target": "readme_supabase_signed_url"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "requirements.txt",
+      "source_location": "line 2",
+      "weight": 1.0,
+      "source": "readme_uvicorn",
+      "target": "requirements_uvicorn"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "requirements.txt",
+      "source_location": "line 11",
+      "weight": 1.0,
+      "source": "requirements_langchain",
+      "target": "requirements_rag_ecosystem"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "requirements.txt",
+      "source_location": "line 12",
+      "weight": 1.0,
+      "source": "requirements_langchain_core",
+      "target": "requirements_rag_ecosystem"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "requirements.txt",
+      "source_location": "line 13",
+      "weight": 1.0,
+      "source": "requirements_langchain_community",
+      "target": "requirements_rag_ecosystem"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "requirements.txt",
+      "source_location": "line 14",
+      "weight": 1.0,
+      "source": "requirements_langchain_google_genai",
+      "target": "requirements_rag_ecosystem"
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "hyperedge_pdf_pipeline",
+      "label": "PDF Extraction Pipeline",
+      "nodes": [
+        "readme_process_document_worker",
+        "readme_pdf_extract_endpoint",
+        "readme_supabase_signed_url"
+      ],
+      "relation": "participates_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 50-102"
+    },
+    {
+      "id": "hyperedge_langchain_rag_stack",
+      "label": "LangChain RAG Stack",
+      "nodes": [
+        "requirements_langchain",
+        "requirements_langchain_core",
+        "requirements_langchain_community",
+        "requirements_langchain_google_genai"
+      ],
+      "relation": "participates_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "requirements.txt",
+      "source_location": "line 11-14"
+    },
+    {
+      "id": "hyperedge_fastapi_service_core",
+      "label": "FastAPI Service Core",
+      "nodes": [
+        "readme_fastapi_microservice",
+        "readme_app_main",
+        "readme_app_routers_pdf"
+      ],
+      "relation": "participates_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "line 3-17"
+    }
+  ]
+}
