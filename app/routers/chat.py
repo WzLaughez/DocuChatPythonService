@@ -64,7 +64,7 @@ def _format_docs(docs) -> str:
         meta = doc.metadata or {}
         page = meta.get("page", meta.get("page_number", "?"))
         chunk = meta.get("chunk_index", "?")
-        header = f"[Halaman {page}, Chunk {chunk}]"
+        header = f"[Halaman {page}]"
         parts.append(f"{header}\n{doc.page_content}")
     return "\n\n".join(parts)
 
