@@ -92,6 +92,7 @@ async def process_document(req: ProcessRequest) -> ProcessResponse:
          — pre_delete_collection=True removes old chunks for this document
       6. Mark document status → ready in Supabase documents table
     """
+    print(f"[process] START document_id={req.document_id} pdf_url={req.pdf_url[:60]}")
     supabase = _get_supabase()
     embeddings_model = _get_embeddings()
 

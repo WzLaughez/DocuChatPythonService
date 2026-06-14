@@ -15,8 +15,9 @@ langchain-text-splitters>=0.2.0
 langchain-google-genai>=1.0.0
 langchain-postgres>=0.0.9
 
-# PostgreSQL async driver (required by langchain-postgres PGVector async operations)
+# PostgreSQL drivers
 asyncpg>=0.29.0
+psycopg[binary,pool]>=3.1.0
 
 # Supabase client (still needed for documents table status updates)
 supabase>=2.0.0
