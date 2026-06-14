@@ -1,4 +1,5 @@
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, BackgroundTasks
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
@@ -77,8 +78,14 @@ async def _embed_with_retry(
     raise RuntimeError("embed_with_retry: unreachable")
 
 
-@router.post("", response_model=ProcessResponse)
-async def process_document(req: ProcessRequest) -> ProcessResponse:
+@router.post("")
+async def process_document(req: ProcessRequest, background_tasks: BackgroundTasks):
+    """Accepts request immediately (202), runs pipeline in background."""
+    background_tasks.add_task(_run_pipeline, req)
+    return JSONResponse({"status": "processing", "document_id": req.document_id}, status_code=202)
+
+
+async def _run_pipeline(req: ProcessRequest) -> None:
     """
     Full RAG pipeline via LangChain + PGVector.
 
@@ -103,10 +110,10 @@ async def process_document(req: ProcessRequest) -> ProcessResponse:
             r.raise_for_status()
         except httpx.HTTPStatusError as e:
             _mark_failed(supabase, req.document_id)
-            raise HTTPException(502, f"Failed to download PDF: {e}")
+            print(f"[process] ERROR download failed: {e}"); return
         except httpx.RequestError as e:
             _mark_failed(supabase, req.document_id)
-            raise HTTPException(502, f"Network error: {e}")
+            print(f"[process] ERROR network: {e}"); return
 
     # ── 2. Extract via LangChain PyPDFLoader ───────────────────
     try:
@@ -119,7 +126,7 @@ async def process_document(req: ProcessRequest) -> ProcessResponse:
         docs = loader.load()
     except Exception as e:
         _mark_failed(supabase, req.document_id)
-        raise HTTPException(422, f"PDF parse error: {e}")
+        print(f"[process] ERROR pdf parse: {e}"); return
     finally:
         try:
             os.unlink(tmp_path)
@@ -134,7 +141,7 @@ async def process_document(req: ProcessRequest) -> ProcessResponse:
 
     if not split_docs:
         _mark_failed(supabase, req.document_id)
-        raise HTTPException(400, "No chunks produced — PDF may be empty or image-only.")
+        print("[process] ERROR no chunks produced"); return
 
     # ── 4. Inject metadata into each chunk ─────────────────────
     valid_docs = []
@@ -149,7 +156,7 @@ async def process_document(req: ProcessRequest) -> ProcessResponse:
 
     if not valid_docs:
         _mark_failed(supabase, req.document_id)
-        raise HTTPException(400, "All chunks were empty after stripping.")
+        print("[process] ERROR all chunks empty"); return
 
     # ── 5. Store + embed via LangChain PGVector ────────────────
     # collection_name = document_id → one collection per document
@@ -169,7 +176,7 @@ async def process_document(req: ProcessRequest) -> ProcessResponse:
         print("[process] PGVector storage error:")
         traceback.print_exc()
         _mark_failed(supabase, req.document_id)
-        raise HTTPException(502, f"Vector storage failed: {type(e).__name__}: {e}")
+        print(f"[process] ERROR pgvector: {type(e).__name__}: {e}"); return
 
     # ── 6. Mark ready in Supabase documents table ──────────────
     supabase.table("documents").update({
@@ -177,12 +184,7 @@ async def process_document(req: ProcessRequest) -> ProcessResponse:
         "page_count": page_count,
     }).eq("id", req.document_id).execute()
 
-    return ProcessResponse(
-        document_id=req.document_id,
-        page_count=page_count,
-        chunk_count=len(valid_docs),
-        embedded=len(valid_docs),
-    )
+    print(f"[process] DONE document_id={req.document_id} pages={page_count} chunks={len(valid_docs)}")
 
 
 def _mark_failed(supabase: Client, document_id: str) -> None:
